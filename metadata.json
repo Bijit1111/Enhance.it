@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Enhance.it",
+  "description": "Professional-grade portrait enhancement using Gemini 3 Pro Vision, simulating the Sony A1 + 85mm f/1.4 setup while preserving identity and background.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
